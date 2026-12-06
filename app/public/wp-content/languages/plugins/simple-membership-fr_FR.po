@@ -1,0 +1,2273 @@
+# Translation of Plugins - Simple Membership - Stable (latest release) in French (France)
+# This file is distributed under the same license as the Plugins - Simple Membership - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-07-26 10:41:14+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fr\n"
+"Project-Id-Version: Plugins - Simple Membership - Stable (latest release)\n"
+
+#: classes/admin-includes/class.swpm-reports-admin-menu.php:133
+msgid "Apply"
+msgstr "Appliquer "
+
+#: classes/class.swpm-post-list.php:245
+msgid "No items found."
+msgstr "Aucun élément trouvé."
+
+#: views/admin_add_level.php:24 views/admin_edit.php:69
+#: views/admin_edit.php:125 views/admin_edit_level.php:26
+#: views/admin_edit_v2.php:111 views/admin_edit_v2.php:168
+msgid "this documentation"
+msgstr "cette documentation"
+
+#: classes/class.swpm-settings.php:1507 views/admin_tools_settings.php:133
+msgid "This documentation"
+msgstr "Cette documentation"
+
+#: classes/class.swpm-utils-misc.php:528
+msgid "renew"
+msgstr "renouveler"
+
+#: classes/class.swpm-post-list.php:69
+msgid "Type"
+msgstr "Type"
+
+#: classes/class.swpm-membership-levels.php:265
+msgid "Add Level"
+msgstr "Ajouter un niveau"
+
+#: classes/class.swpm-comment-form-related.php:44
+msgid "Please Login to Comment."
+msgstr "Veuillez vous connecter pour laisser un commentaire."
+
+#: classes/class.swpm-comment-form-related.php:19
+msgid "Please login to comment."
+msgstr "Veuillez vous connecter pour laisser un commentaire."
+
+#: classes/class.swpm-post-list.php:50 classes/class.swpm-post-list.php:60
+#: classes/class.swpm-post-list.php:70
+#: views/payments/admin_edit_transaction.php:323
+msgid "Status"
+msgstr "État"
+
+#: classes/class.swpm-post-list.php:59
+msgid "Categories"
+msgstr "Catégories"
+
+#: classes/class.swpm-post-list.php:140
+msgid "Protection settings updated!"
+msgstr "Réglages de protection mis à jour !"
+
+#: classes/class.simple-wp-membership.php:988 classes/class.swpm-form.php:85
+msgid "Password is required"
+msgstr "Le mot de passe est demandé"
+
+#: classes/class.swpm-form.php:92
+msgid "Password mismatch"
+msgstr "Le mot de passe ne correspond pas"
+
+#: classes/class.simple-wp-membership.php:983 classes/class.swpm-form.php:103
+msgid "Email is required"
+msgstr "L'email est demandé"
+
+#: classes/class.swpm-form.php:107
+msgid "Email is invalid"
+msgstr "L'email est invalide"
+
+#: classes/class.swpm-form.php:121
+msgid "Email is already used."
+msgstr "L'email est déjà utilisé."
+
+#: classes/class.swpm-form.php:176
+msgid "Member since field is invalid"
+msgstr "Le champ \"Membre depuis\" est invalide"
+
+#: classes/class.swpm-form.php:197
+msgid "Gender field is invalid"
+msgstr "Le champ \"Genre\" est invalide"
+
+#: classes/class.swpm-form.php:208
+msgid "Account state field is invalid"
+msgstr "Le champ \"Etat de l'abonné\" est invalide"
+
+#: classes/admin-includes/class.swpm-system-info-menu-tab.php:285
+msgid "Login"
+msgstr "Connexion"
+
+#: classes/class.swpm-front-registration.php:290
+msgid "Please correct the following"
+msgstr "Veuillez corriger ce qui suit"
+
+#: classes/admin-includes/class.swpm-login-events-list-table.php:46
+#: classes/class.swpm-members.php:15
+msgid "Member"
+msgstr "Membre"
+
+#: classes/admin-includes/class.swpm-reports-admin-menu.php:40
+#: classes/class.simple-wp-membership.php:1167
+#: classes/class.swpm-members.php:16 classes/class.swpm-members.php:1011
+#: classes/class.swpm-members.php:1018
+msgid "Members"
+msgstr "Membres"
+
+#: classes/admin-includes/class.swpm-send-direct-email-menu.php:424
+#: classes/class.swpm-members.php:32 views/admin_members_list.php:49
+msgid "Account State"
+msgstr "Etat de l'abonné"
+
+#: classes/class.swpm-membership-levels.php:26
+msgid "Role"
+msgstr "Rôle"
+
+#: classes/class.swpm-settings.php:74
+msgid "Plugin Documentation"
+msgstr "Plugin Documentation"
+
+#: classes/class.swpm-settings.php:80
+msgid "Enable Free Membership"
+msgstr "Activer l'Accès Gratuit"
+
+#: classes/class.swpm-settings.php:91
+msgid "Free Membership Level ID"
+msgstr "ID du Niveau Accès Gratuit"
+
+#: classes/class.swpm-settings.php:97
+msgid "Assign free membership level ID"
+msgstr "Attibuer un ID pour le Niveau Accès Gratuit"
+
+#: classes/class.swpm-settings.php:219
+msgid "Pages Settings"
+msgstr "Page des paramétres"
+
+#: classes/class.swpm-settings.php:222
+msgid "Login Page URL"
+msgstr "URL de connexion"
+
+#: classes/class.swpm-settings.php:244
+msgid "Join Us Page URL"
+msgstr "URL \"Nous Rejoindre\""
+
+#: classes/class.swpm-settings.php:255
+msgid "Edit Profile Page URL"
+msgstr "URL Edition du profil"
+
+#: classes/class.swpm-settings.php:266
+msgid "Password Reset Page URL"
+msgstr "URL Modifier Mot de Passe"
+
+#: classes/class.swpm-settings.php:291
+msgid "Test & Debug Settings"
+msgstr "Tests et Débugs"
+
+#: classes/class.swpm-settings.php:369
+msgid "Email Misc. Settings"
+msgstr "Paramètres Email"
+
+#: classes/class.swpm-settings.php:396
+msgid "Email Settings (Prompt to Complete Registration )"
+msgstr "Paramètres Email (Indique une Inscription Complète)"
+
+#: classes/admin-includes/class.swpm-send-direct-email-menu.php:312
+#: classes/class.swpm-settings.php:410 classes/class.swpm-settings.php:441
+#: classes/class.swpm-settings.php:522 classes/class.swpm-settings.php:547
+#: classes/class.swpm-settings.php:581 classes/class.swpm-settings.php:617
+#: classes/class.swpm-settings.php:642 classes/class.swpm-settings.php:678
+#: classes/class.swpm-settings.php:736 classes/class.swpm-settings.php:794
+msgid "Email Body"
+msgstr "Corps"
+
+#: classes/class.swpm-settings.php:427
+msgid "Email Settings (Registration Complete)"
+msgstr "Paramètres Email (Inscription Complète)"
+
+#: classes/class.swpm-settings.php:497
+msgid "Send Email to Member When Added via Admin Dashboard"
+msgstr "Envoie un Mail au Membre quand il est ajouté par le Tableau de Bord"
+
+#: classes/admin-includes/class.swpm-system-info-menu-tab.php:290
+#: classes/class.swpm-utils-misc.php:56
+msgid "Registration"
+msgstr "Inscription"
+
+#: classes/class.swpm-utils-misc.php:84
+msgid "Member Login"
+msgstr "Nom du Membre Utilisateur"
+
+#: classes/admin-includes/class.swpm-system-info-menu-tab.php:300
+#: classes/class.swpm-utils-misc.php:112
+#: classes/shortcode-related/class.swpm-shortcodes-handler.php:259
+msgid "Profile"
+msgstr "Profil"
+
+#: classes/class.swpm-utils-misc.php:140
+msgid "Password Reset"
+msgstr "RAZ Mot de Passe"
+
+#: classes/class.simple-wp-membership.php:763
+msgid "Simple WP Membership Protection"
+msgstr "Simple WP Membership Protection"
+
+#: classes/class.simple-wp-membership.php:775
+msgid "Simple Membership Protection options"
+msgstr "Simple WP Membership Protection"
+
+#: classes/class.simple-wp-membership.php:803
+#: views/admin_membership_manage.php:83
+msgid "Do you want to protect this content?"
+msgstr "Voulez-vous protéger ce contenu ?"
+
+#: classes/class.simple-wp-membership.php:808
+#: views/admin_membership_manage.php:86
+msgid "Select the membership level that can access this content:"
+msgstr "Sélectionnez le niveau d'adhésion qui peut accéder à ce contenu :"
+
+#: classes/class.simple-wp-membership.php:1166
+msgid "WP Membership"
+msgstr "Abonné WP"
+
+#: classes/class.simple-wp-membership.php:1169
+#: classes/class.swpm-settings.php:1865
+msgid "Settings"
+msgstr "Paramètres"
+
+#: views/add-v2.php:104 views/add.php:34 views/edit-v2.php:91 views/edit.php:39
+msgid "Repeat Password"
+msgstr "Répétez le Mot de Passe"
+
+#: views/admin_member_form_common_part.php:19
+msgid "Gender"
+msgstr "Genre"
+
+#: views/admin_member_form_common_part.php:26 views/edit-v2.php:118
+#: views/edit.php:51
+msgid "Phone"
+msgstr "Téléphone"
+
+#: views/admin_member_form_common_part.php:30 views/edit-v2.php:127
+#: views/edit.php:55
+msgid "Street"
+msgstr "Rue"
+
+#: views/admin_member_form_common_part.php:34 views/edit-v2.php:136
+#: views/edit.php:59
+msgid "City"
+msgstr "Ville"
+
+#: views/admin_member_form_common_part.php:38 views/edit-v2.php:145
+#: views/edit.php:63
+msgid "State"
+msgstr "Etat"
+
+#: views/admin_member_form_common_part.php:42 views/edit-v2.php:154
+#: views/edit.php:67
+msgid "Zipcode"
+msgstr "Code postal"
+
+#: views/admin_member_form_common_part.php:46 views/edit-v2.php:163
+#: views/edit.php:71
+msgid "Country"
+msgstr "Pays"
+
+#: views/admin_member_form_common_part.php:50
+msgid "Company"
+msgstr "Entreprise"
+
+#: classes/class.swpm-members.php:1020 views/admin_add.php:11
+#: views/admin_add_v2.php:43
+msgid "Add Member"
+msgstr "Ajouter un Membre"
+
+#: views/admin_add.php:12 views/admin_add_v2.php:44
+msgid "Create a brand new user and add it to this site."
+msgstr "Créer un nouveau utilisateur et l'ajouter à ce site."
+
+#: views/admin_add.php:16 views/admin_add.php:20 views/admin_add_level.php:32
+#: views/admin_add_level.php:36 views/admin_add_level.php:40
+#: views/admin_add_v2.php:48 views/admin_add_v2.php:55 views/admin_edit.php:28
+#: views/admin_edit.php:49 views/admin_edit_level.php:40
+#: views/admin_edit_level.php:44 views/admin_edit_level.php:48
+#: views/admin_edit_v2.php:58 views/admin_edit_v2.php:79
+msgid "(required)"
+msgstr "(requis)"
+
+#: views/admin_add.php:20 views/admin_add_v2.php:55 views/admin_edit.php:49
+#: views/admin_edit_v2.php:79
+msgid "E-mail"
+msgstr "Email"
+
+#: views/admin_add_level.php:36 views/admin_edit_level.php:44
+msgid "Default WordPress Role"
+msgstr "Rôle WordPress par défaut"
+
+#: views/admin_edit.php:20 views/admin_edit_v2.php:49
+msgid "Edit Member"
+msgstr "Editer le Membre"
+
+#: views/admin_edit.php:22 views/admin_edit_v2.php:52
+msgid "Edit existing member details."
+msgstr "Editer les détails du membre existant."
+
+#: views/admin_membership_manage.php:48
+msgid "Example Content Protection Settings"
+msgstr "Exemple de Paramètres de Protection"
+
+#: views/admin_add.php:24 views/admin_add_v2.php:62
+msgid "(twice, required)"
+msgstr "(requis, deux fois)"
+
+#: views/admin_add.php:29 views/admin_edit.php:57
+msgid "Strength indicator"
+msgstr "Indicateur de sûreté"
+
+#: views/admin_add.php:30 views/admin_add_v2.php:74 views/admin_edit.php:58
+#: views/admin_edit_v2.php:99
+msgid "Hint: The password should be at least seven characters long. To make it stronger, use upper and lower case letters, numbers and symbols like ! \" ? $ % ^ &amp; )."
+msgstr "Remarque : Le mot de passe doit comporter au moins sept caractères. Pour le rendre plus fort, utiliser des majuscules et des minuscules, des chiffres et des symboles comme ! \" ? $ % ^)."
+
+#: classes/admin-includes/class.swpm-members-report-menu-tab.php:134
+#: views/admin_add.php:34 views/admin_add_v2.php:78 views/admin_edit.php:62
+#: views/admin_edit_v2.php:104 views/loggedin.php:20
+msgid "Account Status"
+msgstr "Statut du Compte"
+
+#: classes/class.swpm-utils.php:252 views/admin_members_list.php:37
+msgid "Active"
+msgstr "Actif"
+
+#: classes/class.swpm-utils.php:253 views/admin_members_list.php:38
+msgid "Inactive"
+msgstr "Inanctif"
+
+#: classes/class.swpm-utils.php:255 views/admin_members_list.php:40
+msgid "Pending"
+msgstr "En attente"
+
+#: classes/class.swpm-utils.php:256 views/admin_members_list.php:42
+msgid "Expired"
+msgstr "Expiré"
+
+#: views/admin_tools_settings.php:89 views/admin_tools_settings.php:176
+msgid "OR"
+msgstr "OU"
+
+#: views/admin_tools_settings.php:103
+msgid "Submit"
+msgstr "Soumettre"
+
+#: views/admin_category_list.php:31 views/admin_post_list.php:44
+#: views/edit-v2.php:207 views/edit.php:88
+msgid "Update"
+msgstr "Mise à jour"
+
+#: views/loggedin.php:24
+msgid "Membership"
+msgstr "Adhésion"
+
+#: classes/admin-includes/class.swpm-system-info-menu-tab.php:295
+#: classes/class.swpm-front-registration.php:76
+#: classes/class.swpm-utils-misc.php:514 views/login.php:88
+msgid "Join Us"
+msgstr "Nous Rejoindre"
+
+#: classes/class.swpm-settings.php:49 classes/class.swpm-settings.php:814
+msgid "Advanced Settings"
+msgstr "Réglages avancés"
+
+#: classes/admin-includes/class.swpm-login-events-list-table.php:269
+#: classes/class.swpm-membership-levels.php:213 views/admin_members_list.php:60
+#: views/payments/admin_all_payment_transactions.php:19
+#: views/payments/admin_all_payment_transactions.php:27
+msgid "Search"
+msgstr "Rechercher"
+
+#: views/payments/admin_create_payment_buttons.php:63
+msgid "Next"
+msgstr "Suivant"
+
+#: classes/admin-includes/class.swpm-member-logins-report-menu-tab.php:248
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:216
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:271
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:375
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:622
+#: views/admin_addon_settings.php:15 views/admin_membership_manage.php:104
+msgid "Save Changes"
+msgstr "Enregistrer les modifications"
+
+#: views/payments/payment-gateway/admin_braintree_buy_now_button.php:37
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:220
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:169
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:309
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:201
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:317
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:378
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:99
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:95
+msgid "Button ID"
+msgstr "ID du bouton"
+
+#: classes/class.swpm-settings.php:1463 classes/class.swpm-settings.php:1518
+#: classes/class.swpm-settings.php:1566 classes/class.swpm-settings.php:1598
+msgid "Settings updated!"
+msgstr "Paramètres mis à jour&nbsp;!"
+
+#: classes/class.simple-wp-membership.php:1173
+msgid "Add-ons"
+msgstr "Add-ons"
+
+#: classes/class.swpm-wp-loaded-tasks.php:24
+#: classes/class.swpm-wp-loaded-tasks.php:34
+#: classes/shortcode-related/class.swpm-shortcodes-handler.php:544
+msgid "You are not logged in."
+msgstr "Vous n’êtes pas connecté."
+
+#: classes/admin-includes/class.swpm-tools-admin-menu.php:25
+#: classes/class.simple-wp-membership.php:1171
+msgid "Tools"
+msgstr "Outils"
+
+#: classes/admin-includes/class.swpm-payments-admin-menu.php:32
+#: classes/class.swpm-settings.php:47
+msgid "Payment Settings"
+msgstr "Réglages des paiements"
+
+#: classes/class.swpm-auth.php:257
+msgid "Please login again."
+msgstr "Veuillez vous reconnecter."
+
+#: classes/class.swpm-admin-registration.php:226
+msgid "Your current password"
+msgstr "Votre mot de passe actuel"
+
+#: classes/class.swpm-members.php:1013
+#: classes/class.swpm-membership-levels.php:223 views/admin_members_list.php:74
+msgid "Add New"
+msgstr "Ajouter"
+
+#: classes/class.swpm-admin-registration.php:92
+#: classes/class.swpm-admin-registration.php:209
+#: classes/class.swpm-admin-registration.php:248
+#: classes/class.swpm-admin-registration.php:258
+#: classes/class.swpm-membership-level.php:108
+#: classes/class.swpm-membership-level.php:174
+msgid "Please correct the following:"
+msgstr "S'il vous plait, veuillez corriger ce qui suit :"
+
+#: classes/class.swpm-ajax.php:27 classes/class.swpm-ajax.php:43
+#: classes/class.swpm-ajax.php:54
+msgid "Available"
+msgstr "Disponible"
+
+#: classes/class.swpm-auth.php:339
+msgid "Account is inactive."
+msgstr "Le Compte est Inactif."
+
+#: classes/class.swpm-auth.php:391
+msgid "You are logged in as:"
+msgstr "Vous êtes connecté en tant que :"
+
+#: classes/admin-includes/class.swpm-payments-list-table.php:139
+#: classes/class.swpm-members.php:27 views/add-v2.php:113 views/add.php:38
+#: views/admin_member_form_common_part.php:11 views/edit-v2.php:100
+#: views/edit.php:43 views/payments/admin_add_edit_transaction_manually.php:119
+#: views/payments/admin_edit_transaction.php:329
+msgid "First Name"
+msgstr "Prénom"
+
+#: classes/admin-includes/class.swpm-payments-list-table.php:140
+#: classes/class.swpm-members.php:28 views/add-v2.php:122 views/add.php:42
+#: views/admin_member_form_common_part.php:15 views/edit-v2.php:109
+#: views/edit.php:47 views/payments/admin_add_edit_transaction_manually.php:127
+#: views/payments/admin_edit_transaction.php:333
+msgid "Last Name"
+msgstr "Nom"
+
+#: classes/admin-includes/class.swpm-payment-buttons-list-table.php:97
+#: classes/admin-includes/class.swpm-payments-list-table.php:166
+#: classes/class.swpm-members.php:56
+#: classes/class.swpm-membership-levels.php:40
+msgid "Delete"
+msgstr "Supprimer"
+
+#: classes/admin-includes/class.swpm-login-events-list-table.php:47
+#: classes/admin-includes/class.swpm-member-logins-report-menu-tab.php:92
+#: classes/admin-includes/class.swpm-member-logins-report-menu-tab.php:159
+#: classes/admin-includes/class.swpm-payments-list-table.php:142
+#: classes/class.swpm-post-list.php:47 classes/class.swpm-post-list.php:56
+#: classes/class.swpm-post-list.php:66
+#: views/payments/admin_add_edit_transaction_manually.php:169
+msgid "Date"
+msgstr "Date"
+
+#: classes/admin-includes/class.swpm-members-report-menu-tab.php:75
+#: classes/admin-includes/class.swpm-members-report-menu-tab.php:135
+#: classes/admin-includes/class.swpm-membership-level-report-menu-tab.php:56
+#: classes/class.swpm-category-list.php:41
+msgid "Count"
+msgstr "Décompte"
+
+#: classes/class.swpm-category-list.php:40
+msgid "Description"
+msgstr "Description"
+
+#: classes/admin-includes/class.swpm-payments-list-table.php:145
+#: views/payments/admin_add_edit_transaction_manually.php:153
+msgid "Amount"
+msgstr "Montant"
+
+#: classes/admin-includes/class.swpm-payments-list-table.php:143
+#: views/payments/admin_add_edit_transaction_manually.php:177
+#: views/payments/admin_edit_transaction.php:280
+msgid "Transaction ID"
+msgstr "ID de la transaction"
+
+#: classes/class.swpm-ajax.php:20
+msgid "Invalid Email Address"
+msgstr "Adresse de messagerie non valide"
+
+#: classes/class.swpm-auth.php:345
+msgid "Account is pending."
+msgstr "L’état du compte est en attente."
+
+#: classes/class.swpm-utils-subscription.php:508
+#: classes/shortcode-related/class.swpm-shortcodes-handler.php:308
+msgid "No active subscriptions"
+msgstr "Aucun abonnement en cours de validité"
+
+#: classes/class.swpm-utils.php:246
+msgid "Female"
+msgstr "Femme"
+
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:121
+msgid "Stripe API ID"
+msgstr "Bande API ID"
+
+#: views/payments/admin_all_payment_transactions.php:70
+msgid "Add a Transaction Manually"
+msgstr "Ajouter une transaction manuellement"
+
+#: views/payments/admin_add_edit_transaction_manually.php:204
+#: views/payments/admin_edit_transaction.php:394
+msgid "Save Transaction Data"
+msgstr "Enregistrer les données de transaction"
+
+#: classes/admin-includes/class.swpm-send-direct-email-menu.php:422
+#: classes/class.swpm-utils.php:964
+#: views/payments/admin_add_edit_transaction_manually.php:135
+#: views/payments/admin_edit_transaction.php:369
+msgid "Member ID"
+msgstr "ID membre"
+
+#: views/payments/admin_add_edit_transaction_manually.php:104
+msgid "Add New Transaction"
+msgstr "Ajouter une nouvelle transaction"
+
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:537
+msgid "Pre-fills the email address of the logged-in member on the Stripe checkout form when possible"
+msgstr "Pré-remplis quand cela est possible l’adresse de messagerie du membre connecté dans le formulaire de paiement Stripe"
+
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:597
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:208
+msgid "Webhook Endpoint URL"
+msgstr "URL du point de terminaison Webhook"
+
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:108
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:392
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:113
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:467
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:168
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:143
+msgid "Use Global API Keys Settings"
+msgstr "Utiliser les paramètres de clés API globales"
+
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:589
+msgid "Stripe API Live secret key"
+msgstr "Clé secrète API Live de Stripe"
+
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:521
+msgid "Stripe Global Settings"
+msgstr "Paramètres généraux de Stripe"
+
+#: classes/admin-includes/class.swpm-payments-list-table.php:147
+#: views/payments/admin_add_edit_transaction_manually.php:193
+msgid "Status/Note"
+msgstr "Statut/Note"
+
+#: classes/class.swpm-settings.php:385
+msgid "Allow HTML in Emails"
+msgstr "Autoriser le code HTML dans les e-mails"
+
+#: classes/shortcode-related/class.swpm-shortcodes-handler.php:365
+msgid "Unsubscribe from PayPal"
+msgstr "Se désabonner de PayPal"
+
+#: classes/class.swpm-settings.php:558
+msgid "Disable Email Notification After Upgrade"
+msgstr "Désactiver les notifications par e-mail lors de la mise à niveau"
+
+#: classes/class.swpm-ajax.php:16 classes/class.swpm-ajax.php:36
+msgid "Nonce check failed. Please reload the page."
+msgstr "La vérification a échoué. Veuillez recharger la page."
+
+#: classes/class.swpm-utils-misc.php:1159
+#: views/payments/admin_create_payment_buttons.php:49
+msgid "Stripe Buy Now"
+msgstr "Acheter maintenant par Stripe"
+
+#: classes/class.swpm-utils-misc.php:1154
+#: views/payments/admin_create_payment_buttons.php:45
+msgid "PayPal Subscription"
+msgstr "Abonnement PayPal"
+
+#: classes/class.swpm-utils-misc.php:1153
+#: views/payments/admin_create_payment_buttons.php:43
+msgid "PayPal Buy Now"
+msgstr "Acheter maintenant via PayPal"
+
+#: classes/class.swpm-utils-misc.php:1161
+#: views/payments/admin_create_payment_buttons.php:47
+msgid "Braintree Buy Now"
+msgstr "Achetez maintenant Braintree"
+
+#: classes/class.swpm-utils-misc.php:1160
+#: views/payments/admin_create_payment_buttons.php:51
+msgid "Stripe Subscription"
+msgstr "Abonnement Stripe"
+
+#: classes/class.simple-wp-membership.php:1097
+msgid "Password must contain at least:"
+msgstr "Le mot de passe doit contenir au moins :"
+
+#: views/admin_category_list.php:16 views/admin_membership_manage.php:34
+msgid "to learn more."
+msgstr "pour en savoir plus."
+
+#: views/admin_post_list.php:16
+msgid "bulk protect posts and pages documentation"
+msgstr "la documentation concernant les changements groupés pour les articles et les pages"
+
+#: views/admin_category_list.php:26 views/admin_post_list.php:39
+msgid "General Protection"
+msgstr "Protection générale"
+
+#: classes/class.swpm-settings.php:999
+msgid "Payment Notification Forward URL"
+msgstr "URL de transfert de notification du paiement"
+
+#: views/admin_add_level.php:60 views/admin_add_level.php:73
+#: views/admin_add_level.php:91 views/admin_add_level.php:103
+#: views/admin_edit_level.php:74 views/admin_edit_level.php:87
+#: views/admin_edit_level.php:106 views/admin_edit_level.php:129
+msgid "View Documentation"
+msgstr "Voir la documentation"
+
+#: classes/class.swpm-auth.php:355
+msgid "You need to activate your account. If you didn't receive an email then %s to resend the activation email."
+msgstr "Vous devez activer votre compte. Si vous n’avez pas reçu d’e-mail alors %s pour renvoyer l’e-mail d’activation."
+
+#: classes/class.swpm-utils-misc.php:229
+msgid "Action Status"
+msgstr "Statut de cette action"
+
+#: classes/class.swpm-utils-member.php:88
+msgid "No Expiry"
+msgstr "Pas d’expiration"
+
+#: views/admin_add_level.php:97 views/admin_edit_level.php:112
+msgid "Email Activation"
+msgstr "Activation par e-mail"
+
+#: classes/class.swpm-access-control.php:147
+msgid "This content can only be viewed by members who joined on or before "
+msgstr "Ce contenu ne peut être vu que par les membres qui ont adhéré avant le "
+
+#: classes/class.swpm-front-registration.php:838
+msgid "Success! Your account has been activated successfully."
+msgstr "Votre compte a bien été crée."
+
+#: classes/class.swpm-front-registration.php:235
+msgid "You need to confirm your email address. Please check your email and follow instructions to complete your registration."
+msgstr "Vous devez confirmer votre adresse de messagerie. Veuillez vérifier vos e-mails et suivre les instructions envoyées pour terminer votre enregistrement."
+
+#: views/account_delete_warning.php:13
+msgid "It will also delete the associated WordPress user account."
+msgstr "Ceci supprimera également le compte utilisateur WordPress associé."
+
+#: views/account_delete_warning.php:12
+msgid "You are about to delete an account. This will delete user data associated with this account. "
+msgstr "Vous êtes sur le point de supprimer un compte. Cela supprimera les données utilisateur associées à ce compte."
+
+#: classes/class.swpm-utils.php:770 views/account_delete_warning.php:8
+#: views/account_delete_warning.php:21
+msgid "Confirm Account Deletion"
+msgstr "Confirmer la suppression de compte"
+
+#: views/account_delete_warning.php:20
+msgid "Password: "
+msgstr "Mot de passe : "
+
+#: views/account_delete_warning.php:14
+msgid "(NOTE: for safety, we do not allow deletion of any associated WordPress account with administrator role)."
+msgstr "(REMARQUE : pour des raisons de sécurité, nous n’autorisons pas la suppression d’un compte WordPress associé au rôle d’administrateur)."
+
+#: classes/class.swpm-settings.php:860
+msgid "Use this option if you want the members to be automatically logged into your site right after they complete the registration. This option will override any after registration redirection and instead it will trigger the after login redirection. Read <a href=\"https://simple-membership-plugin.com/configure-auto-login-after-registration-members/\" target=\"_blank\">this documentation</a> to learn more."
+msgstr "Utilisez cette option si vous voulez que les membres soient automatiquement connectés à votre site à leur fin de leur enregistrement. Cette option conduit à ignorer toute redirection après enregistrement pour déclencher à la place une redirection après connexion. Lisez <a href=\"https://simple-membership-plugin.com/configure-auto-login-after-registration-members/\" target=\"_blank\">cette documentation</a> pour en savoir plus.."
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:333
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:444
+msgid "PayPal Credit"
+msgstr "PayPal Crédit"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:289
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:400
+msgid "Select button layout."
+msgstr "Sélectionnez la disposition des boutons."
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:288
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:399
+msgid "Horizontal"
+msgstr "Horizontal"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:287
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:398
+msgid "Vertical"
+msgstr "Vertical"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:319
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:430
+msgid "Black"
+msgstr "Noir"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:281
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:392
+msgid "Select button shape."
+msgstr "Sélectionner la forme du bouton."
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:317
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:428
+msgid "Silver"
+msgstr "Argent"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:316
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:427
+msgid "Blue"
+msgstr "Bleu"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:315
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:426
+msgid "Gold"
+msgstr "Or"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:297
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:408
+msgid "Medium"
+msgstr "Moyen"
+
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:351
+msgid "Sandbox Client ID"
+msgstr "Boite à sable ID Client"
+
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:325
+msgid "Live Client ID"
+msgstr "Live Client ID"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:279
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:390
+msgid "Rectangular"
+msgstr "Rectangulair"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:298
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:409
+msgid "Large"
+msgstr "Grand"
+
+#: classes/class.swpm-auth.php:119
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:144
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:176
+msgid "Click here"
+msgstr "Cliquez ici"
+
+#: views/add-v2.php:169 views/add.php:83
+msgid "Privacy Policy"
+msgstr "Politique de confidentialité"
+
+#: classes/class.swpm-settings.php:1106 views/add-v2.php:157 views/add.php:71
+msgid "Terms and Conditions"
+msgstr "Termes & Conditions"
+
+#: classes/class.swpm-front-registration.php:175
+msgid "You must agree to the privacy policy."
+msgstr "Vous devez accepter la politique de confidentialité."
+
+#: classes/class.swpm-members.php:33
+msgid "Last Login Date"
+msgstr "Dernière date de connexion"
+
+#: classes/class.swpm-front-registration.php:161
+msgid "You must accept the terms and conditions."
+msgstr "Vous devez accepter les termes et conditions."
+
+#: views/admin_tools_settings.php:129 views/admin_tools_settings.php:139
+msgid "Re-create the Required Pages"
+msgstr "Recréer les pages requises"
+
+#: classes/class.swpm-settings.php:1143
+msgid "Privacy Policy Page URL"
+msgstr "URL de la page Politique de confidentialité"
+
+#: classes/class.swpm-settings.php:1132
+msgid "Enable Privacy Policy"
+msgstr "Activer la politique de confidentialité"
+
+#: views/admin_tools_settings.php:18
+msgid "The required pages have been re-created."
+msgstr "Les pages requises ont été recréées."
+
+#: classes/class.swpm-settings.php:1121
+msgid "Terms and Conditions Page URL"
+msgstr "URL de la page des Termes et Conditions"
+
+#: classes/class.swpm-settings.php:1110
+msgid "Enable Terms and Conditions"
+msgstr "Activer les Termes et Conditions"
+
+#: classes/class.swpm-settings.php:1065
+msgid "Enable Auto Create Member Accounts"
+msgstr "Activer la création automatique de comptes de membre"
+
+#: classes/class.swpm-settings.php:1061
+msgid "Create Member Accounts for New WP Users"
+msgstr "Créer des comptes de membre pour les nouveaux utilisateurs WP"
+
+#: classes/class.swpm-settings.php:328
+msgid "Enable Debug"
+msgstr "Activer le Débuggage"
+
+#: classes/shortcode-related/class.swpm-shortcodes-handler.php:276
+msgid "Join Now"
+msgstr "Inscrivez-vous"
+
+#: classes/shortcode-related/class.swpm-shortcodes-handler.php:269
+msgid "Login Here"
+msgstr "Connectez-vous ici"
+
+#: views/admin_edit.php:68 views/admin_edit_v2.php:110
+msgid "This is the member's account status. If you want to manually activate an expired member's account then read"
+msgstr "Ceci est le statut du compte du membre. Si vous souhaitez activer une expiration du compte du membre, lisez"
+
+#: classes/class.swpm-protection.php:28
+msgid "category protection menu"
+msgstr "menu de protection des catégories"
+
+#: classes/class.swpm-settings.php:842
+msgid "After Registration Redirect URL"
+msgstr "URL de redirection après enregistrement"
+
+#: classes/class.simple-wp-membership.php:431
+msgid "You can use the back button of your browser to go back to the site."
+msgstr "Vous pouvez utiliser le bouton de retour de votre navigateur pour revenir au site web."
+
+#: views/edit-v2.php:172 views/edit.php:75
+msgid "Company Name"
+msgstr "Entreprise"
+
+#: views/admin_edit.php:178 views/admin_edit_v2.php:231
+msgid "Save Data"
+msgstr "Enregistrer les informations"
+
+#: classes/class.swpm-utils-misc.php:901
+msgid "(Please Select)"
+msgstr "(Sélectionnez)"
+
+#: classes/class.swpm-ajax.php:47
+msgid "Name contains invalid character"
+msgstr "Le nom contient des caractères spéciaux"
+
+#: views/loggedin.php:53
+msgid "Edit Profile"
+msgstr "Modifier le profil"
+
+#: views/edit-v2.php:85 views/edit-v2.php:94 views/edit.php:36
+#: views/edit.php:40
+msgid "Leave empty to keep the current password"
+msgstr "Laisser vide pour garder le mot de passe actuel"
+
+#: views/admin_members_list.php:41 views/admin_members_list.php:51
+msgid "Incomplete"
+msgstr "Incomplet"
+
+#: views/admin_edit.php:192 views/admin_edit_v2.php:245
+msgid "Delete User Profile"
+msgstr "Supprimer le compte"
+
+#: classes/shortcode-related/class.swpm-shortcodes-handler.php:229
+msgid "Expiry: "
+msgstr "Expiration"
+
+#: classes/class.swpm-post-list.php:49 classes/class.swpm-post-list.php:58
+#: classes/class.swpm-post-list.php:68
+msgid "Author"
+msgstr "Auteur"
+
+#: classes/class.swpm-post-list.php:48 classes/class.swpm-post-list.php:57
+#: classes/class.swpm-post-list.php:67
+msgid "Title"
+msgstr "Titre"
+
+#: classes/class.swpm-members.php:96
+msgid "incomplete"
+msgstr "incomplet"
+
+#: classes/class.swpm-front-registration.php:607
+msgid "Captcha validation failed."
+msgstr "La validation captcha a échoué."
+
+#: classes/class.swpm-front-registration.php:577
+msgid "Please correct the following."
+msgstr "Veuillez corriger ce champ."
+
+#: classes/class.swpm-access-control.php:65
+#: classes/class.swpm-access-control.php:137
+#: classes/class.swpm-access-control.php:221
+msgid "Your account has expired. "
+msgstr "Votre compte a expiré"
+
+#: classes/class.simple-wp-membership.php:1094
+msgid "This field is required"
+msgstr "Ce champ est obligatoire"
+
+#: classes/class.simple-wp-membership.php:1084
+#: classes/class.simple-wp-membership.php:1088
+msgid "Validating, please wait"
+msgstr "En cours de validation, veuillez attendre"
+
+#: classes/class.simple-wp-membership.php:326
+#: classes/class.swpm-settings.php:314 classes/class.swpm-settings.php:315
+#: classes/class.swpm-settings.php:316
+msgid "clicking here"
+msgstr "cliquant ici"
+
+#: classes/admin-includes/class.swpm-payments-list-table.php:141
+msgid "Member Profile"
+msgstr "Profil"
+
+#: classes/admin-includes/class.swpm-payments-list-table.php:90
+msgid "View Profile"
+msgstr "Voir mon profil"
+
+#: classes/class.swpm-membership-levels.php:268
+msgid "Post and Page Protection"
+msgstr "Protection des articles et pages"
+
+#: classes/class.swpm-members.php:61
+msgid "Set Status to Expired"
+msgstr "Définir le statut comme Expiré"
+
+#: classes/class.swpm-members.php:60
+msgid "Set Status to Pending"
+msgstr "Définir le statut comme En attente"
+
+#: classes/class.swpm-members.php:59
+msgid "Set Status to Inactive"
+msgstr "Définir le statut comme Inactif"
+
+#: classes/class.swpm-members.php:58
+msgid "Set Status to Active and Notify"
+msgstr "Définir le statut comme Actif et Notifier"
+
+#: classes/class.swpm-members.php:57
+msgid "Set Status to Active"
+msgstr "Définir le statut comme Actif"
+
+#: classes/class.swpm-comment-form-related.php:83
+msgid "Comments not allowed by a non-member."
+msgstr "Les commentaires sont désactivés pour les utilisateurs non connectés."
+
+#: classes/class.simple-wp-membership.php:1103
+msgid "Minimum "
+msgstr "Minimum "
+
+#: views/admin_tools_settings.php:90
+msgid "For All Incomplete Registrations"
+msgstr "Pour toutes les inscriptions incomplètes"
+
+#: classes/class.swpm-settings.php:836
+msgid "You can create a renewal page for your site. Read <a href=\"https://simple-membership-plugin.com/creating-membership-renewal-button/\" target=\"_blank\">this documentation</a> to learn how to create a renewal page."
+msgstr "Vous pouvez créer une page de renouvellement pour votre site. Lisez <a href=\"https://simple-membership-plugin.com/creating-membership-renewal-button/\" target=\"_blank\">cette documentation</a> pour apprendre comment créer une page de renouvellement."
+
+#: classes/class.swpm-category-list.php:37
+msgid "Category ID"
+msgstr "ID de catégorie"
+
+#: classes/class.swpm-category-list.php:38
+msgid "Category Name"
+msgstr "Nom de catégorie"
+
+#: classes/class.swpm-category-list.php:39
+msgid "Category Type (Taxonomy)"
+msgstr "Type de catégorie (Taxonomie)"
+
+#: views/admin_edit.php:146 views/admin_edit_v2.php:190
+msgid "Last Accessed Date"
+msgstr "Date de dernier accès"
+
+#: views/payments/payment-gateway/admin_braintree_buy_now_button.php:90
+msgid "Private Key"
+msgstr "Clé privée"
+
+#: views/payments/payment-gateway/admin_braintree_buy_now_button.php:83
+msgid "Public Key"
+msgstr "Clé publique"
+
+#: views/payments/payment-gateway/admin_braintree_buy_now_button.php:75
+msgid "Merchant ID"
+msgstr "ID de marchand"
+
+#: views/payments/payment-gateway/admin_braintree_buy_now_button.php:71
+msgid "Braintree API key and account details. You can get this from your Braintree account."
+msgstr "Clé API Braintree et détails du compte. Vous avez ces informations dans votre compte Braintree."
+
+#: classes/class.swpm-settings.php:148
+msgid "Enable this option if you only want the members of the site to be able to post a comment."
+msgstr "Autoriser cette option que si vous voulez que les membres du site puissent poster un commentaire."
+
+#: classes/class.simple-wp-membership.php:733
+msgid "You have the sandbox payment mode enabled in plugin settings. Make sure to turn off the sandbox mode when you want to do live transactions."
+msgstr "Vous avez le mode de paiement par bac à sable en fonction dans les réglages du plugin. Assurez vous de désactiver ce mode bac à sable lorsque vous voulez faire de réelles transactions."
+
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:91
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:87
+msgid "Stripe Subscription Button Configuration"
+msgstr "Configuration du bouton de souscription Stripe"
+
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:570
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:130
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:414
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:135
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:489
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:192
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:167
+msgid "Live Publishable Key"
+msgstr "Clé utilisateur publiable"
+
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:338
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:583
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:137
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:421
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:142
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:496
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:200
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:175
+msgid "Live Secret Key"
+msgstr "Clé utilisateur secrète"
+
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:544
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:116
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:400
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:121
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:475
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:176
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:151
+msgid "Test Publishable Key"
+msgstr "Clé test publiable"
+
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:557
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:123
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:407
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:128
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:482
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:184
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:159
+msgid "Test Secret Key"
+msgstr "Clé test secrète"
+
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:103
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:387
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:108
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:462
+msgid "Stripe API keys. You can get this from your Stripe account."
+msgstr "Clés API Stripe. Vous avez ces données dans votre compte Stripe."
+
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:27
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:308
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:369
+msgid "Stripe Buy Now Button Configuration"
+msgstr "Configuration du bouton \"Acheter maintenant\" de Stripe"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:120
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:318
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:193
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:480
+msgid "Custom Checkout Page Logo Image"
+msgstr "Custom Checkout Page Logo Image"
+
+#: views/payments/payment-gateway/admin_braintree_buy_now_button.php:98
+msgid "Merchant Account ID"
+msgstr "ID du compte marchand"
+
+#: classes/shortcode-related/class.swpm-shortcodes-handler.php:190
+msgid "Click on the following link to complete the registration."
+msgstr "Cliquez le lien ci-dessous pour compléter votre inscription."
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:270
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:381
+#: views/payments/payment-gateway/braintree_button_shortcode_view.php:29
+#: views/payments/payment-gateway/paypal_button_shortcode_view.php:108
+#: views/payments/payment-gateway/paypal_button_shortcode_view.php:110
+#: views/payments/payment-gateway/stripe_button_shortcode_view.php:24
+#: views/payments/payment-gateway/stripe_button_shortcode_view.php:169
+#: views/payments/payment-gateway/stripe_sca_button_shortcode_view.php:28
+#: views/payments/payment-gateway/stripe_sca_button_shortcode_view.php:228
+msgid "Buy Now"
+msgstr "Payer maintenant"
+
+#: views/payments/payment-gateway/admin_braintree_buy_now_button.php:45
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:30
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:228
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:190
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:32
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:317
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:222
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:37
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:324
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:41
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:398
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:120
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:103
+msgid "Button Title"
+msgstr "Titre du bouton"
+
+#: views/login.php:84
+msgid "Forgot Password?"
+msgstr "Mot de passe oublié"
+
+#: views/login.php:74
+msgid "Remember Me"
+msgstr "Se souvenir de moi"
+
+#: views/loggedin.php:28
+msgid "Account Expiry"
+msgstr "Expiration du compte"
+
+#: views/forgot_password.php:24 views/reset_password_using_link.php:79
+msgid "Reset Password"
+msgstr "Réinitialiser le mot de passe"
+
+#: views/admin_edit.php:112 views/admin_edit_v2.php:154
+msgid "Subscriber ID/Reference"
+msgstr "Abonné ID/Référence"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: simple-wp-membership.php
+msgid "https://simple-membership-plugin.com/"
+msgstr "https://simple-membership-plugin.com/"
+
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:171
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:458
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:233
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:208
+msgid "Optional Details"
+msgstr "Détails optionnels"
+
+#. Author of the plugin
+#: simple-wp-membership.php
+msgid "smp7, wp.insider"
+msgstr "smp7, wp.insider"
+
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:119
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:404
+msgid "Billing Cycle Count"
+msgstr "Nombre de cycles de facturation"
+
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:106
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:391
+msgid "Billing Cycle"
+msgstr "Cycle de facturation"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:104
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:302
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:90
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:375
+msgid "PayPal Email"
+msgstr "E-mail PayPal"
+
+#: views/payments/admin_edit_transaction.php:345
+#: views/payments/payment-gateway/admin_braintree_buy_now_button.php:63
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:48
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:246
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:252
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:55
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:340
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:59
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:414
+msgid "Payment Amount"
+msgstr "Montant du paiement"
+
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:98
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:383
+msgid "Billing Amount Each Cycle"
+msgstr "Montant de la Facturation Périodique"
+
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:23
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:303
+msgid "PayPal Subscription Button Configuration"
+msgstr "Configuration du bouton de souscription par PayPal"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:56
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:254
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:212
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:50
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:335
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:269
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:63
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:347
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:67
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:421
+msgid "Payment Currency"
+msgstr "Devise du paiement"
+
+#: views/payments/payment-gateway/admin_braintree_buy_now_button.php:152
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:131
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:329
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:373
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:206
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:493
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:519
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:189
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:473
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:233
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:593
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:357
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:243
+msgid "Save Payment Data"
+msgstr "Enregistrer les données du paiement"
+
+#: views/payments/payment-gateway/admin_braintree_buy_now_button.php:135
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:96
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:294
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:356
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:177
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:464
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:467
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:159
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:443
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:195
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:549
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:282
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:222
+msgid "Return URL"
+msgstr "URL de retour"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:20
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:211
+msgid "PayPal Buy Now Button Configuration"
+msgstr "Configuration du bouton \"Acheter Maintenant\" de PayPal"
+
+#: views/payments/admin_edit_payment_buttons.php:24
+msgid "You can edit a payment button using this interface."
+msgstr "Vous pouvez utiliser cette interface pour éditer le bouton de paiement."
+
+#: views/payments/admin_create_payment_buttons.php:32
+msgid "Select Payment Button Type"
+msgstr "Sélectionnez le Type de Bouton de Paiement"
+
+#: views/payments/admin_create_payment_buttons.php:24
+msgid "You can create a new payment button for your memberships using this interface."
+msgstr "Vous pouvez créer un nouveau bouton de paiement grâce à cette interface."
+
+#: views/payments/admin_all_payment_transactions.php:10
+msgid "All the payments/transactions of your members are recorded here."
+msgstr "Tous les paiements/transactions des membres sont consignés ici."
+
+#: classes/class.swpm-membership-levels.php:267
+msgid "Category Protection"
+msgstr "Protection des Catégories"
+
+#: views/admin_edit.php:153 views/admin_edit_v2.php:197
+msgid "Last Accessed From IP"
+msgstr "Dernier accès par cet IP"
+
+#: classes/class.swpm-front-registration.php:248
+msgid "Registration Successful. "
+msgstr "Inscription réussie."
+
+#: classes/class.swpm-init-time-tasks.php:157
+msgid "Sorry, Password didn't match."
+msgstr "Le mot de passe ne correspond pas."
+
+#: classes/class.swpm-front-registration.php:484
+#: classes/class.swpm-front-registration.php:506
+msgid "Profile updated successfully."
+msgstr "Votre profil a bien été mis à jour."
+
+#: classes/class.swpm-front-registration.php:138
+msgid "Security check: captcha validation failed."
+msgstr "La validation captcha a échoué."
+
+#: classes/class.swpm-admin-registration.php:84
+msgid "Member record added successfully."
+msgstr "Enregistrement du membre ajouté avec succès."
+
+#: classes/admin-includes/class.swpm-payments-admin-menu.php:27
+#: classes/class.simple-wp-membership.php:1170
+msgid "Payments"
+msgstr "Paiements"
+
+#: classes/class.swpm-utils.php:781
+msgid "Delete Account"
+msgstr "Supprimer le compte"
+
+#: classes/class.swpm-utils.php:237
+msgid "Never"
+msgstr "Jamais"
+
+#: classes/class.swpm-settings.php:51
+msgid "Addons Settings"
+msgstr "Configuration des modules compémentaires"
+
+#: views/admin_add_level.php:44 views/admin_add_level.php:46
+#: views/admin_add_level.php:48 views/admin_add_level.php:50
+#: views/admin_edit_level.php:52 views/admin_edit_level.php:55
+#: views/admin_edit_level.php:58 views/admin_edit_level.php:61
+msgid "Expire After"
+msgstr "Expire après"
+
+#: classes/class.swpm-membership-levels.php:266
+msgid "Manage Content Protection"
+msgstr "Gérer la Protection de Contenu"
+
+#: views/admin_addon_settings.php:8
+msgid "Some of the simple membership plugin's addon settings and options will be displayed here (if you have them)"
+msgstr "Quelques simples configurations des outils supplémentaires (Add-on) de \"Simple WP Membership\" et autres options, seront visibles ici (Si vous les avez)."
+
+#: views/admin_add_level.php:53 views/admin_edit_level.php:65
+msgid "(Access expires on a fixed date)"
+msgstr "(Les accès expirent à une date fixée)"
+
+#: classes/class.swpm-settings.php:932
+msgid "Allow users to delete their accounts."
+msgstr "Autoriser les utilisateurs à détruire leurs comptes."
+
+#: classes/class.swpm-settings.php:311
+msgid "Check this option to enable debug logging."
+msgstr "Cochez cette option pour autoriser la connexion pour le débugage."
+
+#: classes/class.swpm-settings.php:962
+msgid "Select how long you want to keep \"pending\" account."
+msgstr "Sélectionnez quelle durée vous voulez fixer pour la fonction compte \"En attente\"."
+
+#: classes/class.swpm-settings.php:950
+msgid "Auto Delete Pending Account"
+msgstr "Suppression automatique du compte \"En attente\""
+
+#: classes/class.swpm-members.php:205
+msgid "No member found."
+msgstr "Aucun membre trouvé."
+
+#: classes/class.swpm-settings.php:108
+msgid "Enables or disables \"more\" tag protection in the posts and pages. Anything after the More tag is protected. Anything before the more tag is teaser content."
+msgstr "Autoriser ou pas la fonction protection par \"Lire la suite\" dans les articles et les pages. Tout ce qui sera après le \"Lire la suite\" sera protégé.Tout ce qui sera avant le \"more\" sera non protégé (teaser)."
+
+#: classes/class.swpm-auth.php:342 classes/class.swpm-auth.php:381
+msgid "Account has expired."
+msgstr "Le compte a expiré."
+
+#: classes/admin-includes/class.swpm-payment-buttons-list-table.php:79
+msgid "Payment Button Title"
+msgstr "Titre de bouton de paiement"
+
+#: classes/admin-includes/class.swpm-payment-buttons-list-table.php:78
+#: views/payments/admin_edit_transaction.php:377
+msgid "Payment Button ID"
+msgstr "ID de bouton e paiement"
+
+#: classes/admin-includes/class.swpm-payment-buttons-list-table.php:82
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:176
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:208
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:385
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:106
+msgid "Button Shortcode"
+msgstr "Bouton du code (shortcode)"
+
+#: classes/class.simple-wp-membership.php:1100 classes/class.swpm-auth.php:249
+msgid "Invalid Username"
+msgstr "Identifiant non valide"
+
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:183
+msgid "Webook Endpoint URL"
+msgstr "URL du point de terminaison Webhook"
+
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:151
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:435
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:156
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:510
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:239
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:214
+msgid "Collect Customer Address"
+msgstr "Collecter l’adresse du client"
+
+#: views/admin_edit.php:149 views/admin_edit.php:156
+#: views/admin_edit_v2.php:193 views/admin_edit_v2.php:200
+msgid "This value gets updated when this member logs into your site."
+msgstr "Cette valeur est mise à jour lorsque ce membre se connecte à votre site."
+
+#: views/admin_edit.php:75 views/admin_edit_v2.php:117
+msgid "Notify User"
+msgstr "Notifier l’utilisateur"
+
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:162
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:137
+msgid "Stripe API Settings"
+msgstr "Réglages de l’API Stripe"
+
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:149
+msgid "Trial Period"
+msgstr "Période d’essai"
+
+#: views/admin_tools_settings.php:98
+msgid "Send Registration Reminder Email Too"
+msgstr "Envoyer également un e-mail de rappel d’inscription"
+
+#: views/admin_tools_settings.php:120
+msgid "A prompt to complete registration email was also sent."
+msgstr "Un e-mail pour terminer l’inscription a également été envoyé."
+
+#: views/admin_tools_settings.php:108
+msgid "Link(s) generated successfully. The following link(s) can be used to complete the registration."
+msgstr "Lien(s) généré(s) avec succès. Le(s) lien(s) suivant(s) peuvent être utilisés pour compléter l’inscription."
+
+#: views/admin_edit.php:78 views/admin_edit_v2.php:120
+msgid "You can use this option to send a quick notification email to this member (the email will be sent when you hit the save button below)."
+msgstr "Vous pouvez utiliser cette option pour envoyer un e-mail de notification rapide à ce membre (l’e-mail sera envoyé lorsque vous cliquerez sur le bouton Enregistrer ci-dessous)."
+
+#: views/admin_tools_settings.php:133
+msgid " has full explanation."
+msgstr " a une explication complète."
+
+#: views/admin_edit.php:53 views/admin_edit_v2.php:87
+msgid "(twice, leave empty to retain old password)"
+msgstr "(deux fois, laissez vide pour conserver l’ancien mot de passe)"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:112
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:310
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:185
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:472
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:167
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:451
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:211
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:571
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:304
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:230
+msgid "Button Image URL"
+msgstr "Adresse de l’image du bouton"
+
+#: views/admin_category_list.php:16
+msgid "category protection documentation"
+msgstr "documentation sur la protection des catégories"
+
+#: views/admin_category_list.php:13
+msgid "Next, select an existing membership level from the drop-down box below and then select the categories you want to grant access to (for that particular membership level)."
+msgstr "Ensuite, sélectionnez un niveau existant dans la liste ci-dessous et enfin choisissez les catégories autorisées (pour ce niveau en particulier)."
+
+#: views/admin_add_level.php:104
+msgid "If enabled, the member's decryptable password is temporarily stored in the database until the account is activated."
+msgstr "S’il est activé, le mot de passe déchiffrable du membre est temporairement stocké dans la base de données jusqu’à ce que le compte soit activé."
+
+#: views/admin_add_level.php:52 views/admin_edit_level.php:64
+msgid "Fixed Date Expiry"
+msgstr "Expire à une date donnée"
+
+#: views/admin_add_level.php:45 views/admin_edit_level.php:53
+msgid "Days (Access expires after given number of days)"
+msgstr "Jours (l’accès expire après un nombre donné de jours)"
+
+#: views/admin_add_level.php:43
+msgid "No Expiry (Access for this level will not expire until cancelled"
+msgstr "N’expire pas (l’accès à ce niveau n’expirera pas jusqu’à son annulation)"
+
+#: classes/class.swpm-utils-subscription.php:595
+msgid "Subscription has been cancelled."
+msgstr "Votre abonnement a été annulé."
+
+#: classes/class.swpm-utils-subscription.php:566
+msgid "Nonce check failed."
+msgstr "La vérification du nonce a échoué."
+
+#: classes/class.swpm-utils-subscription.php:560
+msgid "No token provided."
+msgstr "Aucun jeton fourni."
+
+#: classes/class.swpm-utils-subscription.php:704
+msgid "You will be redirected to the previous page in a few seconds. If not, please <a href=\"\">click here</a>."
+msgstr "Vous serez redirigé vers la page précédente dans quelques secondes. Si ce n’est pas le cas, <a href=\"\">veuillez cliquer ici</a>."
+
+#: classes/class.swpm-utils.php:247
+msgid "Not Specified"
+msgstr "Non Specifié"
+
+#: classes/class.swpm-utils.php:245
+msgid "Male"
+msgstr "Homme"
+
+#: classes/class.swpm-utils-misc.php:596 classes/class.swpm-utils-misc.php:602
+msgid "Error! This action ("
+msgstr "Erreur ! Cette action ("
+
+#: classes/class.swpm-utils-misc.php:224
+msgid "You will be automatically redirected in a few seconds. If not, please %s."
+msgstr "Vous serez automatiquement redirigé en quelques secondes. Si ce n’est pas le cas, veuillez %s."
+
+#. translators: %s: link to rating page
+#: classes/class.swpm-settings.php:1455
+msgid "give us a rating"
+msgstr "donnez-nous une note"
+
+#. translators: %s: link to rating page
+#: classes/class.swpm-settings.php:1455
+msgid "Please %s if you like the plugin."
+msgstr "Veuillez %s si vous aimez le plugin."
+
+#: classes/class.swpm-settings.php:1149
+msgid "Enter the URL of your privacy policy page."
+msgstr "Entrez l’URL de votre page de politique de confidentialité."
+
+#: classes/class.swpm-settings.php:1138
+msgid "Users must accept it before they can complete the registration."
+msgstr "Les utilisateurs doivent l’accepter avant de pouvoir terminer l’inscription."
+
+#: classes/class.swpm-settings.php:1127
+msgid "Enter the URL of your terms and conditions page. You can create a WordPress page and specify your terms in there then specify the URL of that page in the above field."
+msgstr "Entrez l’URL de votre page de conditions générales. Vous pouvez créer une page WordPress et y spécifier vos termes, puis spécifier l’URL de cette page dans le champ ci-dessus."
+
+#: classes/class.swpm-settings.php:1116
+msgid "Users must accept the terms before they can complete the registration."
+msgstr "Les utilisateurs doivent accepter les conditions avant de pouvoir terminer l’inscription."
+
+#: classes/class.swpm-settings.php:1005
+msgid "You can enter an URL here to forward the payment notification after the membership payment has been processed by this plugin. Useful if you want to forward the payment notification to an external script for further processing."
+msgstr "Vous pouvez entrer une URL ici pour transférer la notification de paiement une fois que le paiement de l’adhésion a été traité par ce plugin. Utile si vous souhaitez transférer la notification de paiement à un script externe pour un traitement ultérieur."
+
+#: classes/class.swpm-settings.php:1101
+msgid "When automatically creating a member account using this feature, the membership account status of the user will be set to the one you specify here."
+msgstr "Lors de la création automatique d’un compte de membre à l’aide de cette fonctionnalité, le statut du compte d’adhésion de l’utilisateur sera défini sur celui que vous spécifiez ici."
+
+#: classes/class.swpm-settings.php:1086
+msgid "When automatically creating a member account using this feature, the membership level of the user will be set to the one you specify here."
+msgstr "Lors de la création automatique d’un compte membre à l’aide de cette fonctionnalité, le niveau d’adhésion de l’utilisateur sera défini sur celui que vous spécifiez ici."
+
+#: classes/class.swpm-settings.php:1071
+msgid "Enable this option to automatically create member accounts for any new WP user that is created by another plugin."
+msgstr "Activez cette option pour créer automatiquement des comptes membres pour tout nouvel utilisateur WP créé par un autre plugin."
+
+#: classes/class.swpm-settings.php:987
+msgid "Force WP User Synchronization"
+msgstr "Forcer la synchronisation des utilisateurs WP"
+
+#: classes/class.swpm-settings.php:968
+msgid "Admin Dashboard Access Permission"
+msgstr "Autorisation d’accès au tableau de bord d’administration"
+
+#: classes/class.swpm-settings.php:944
+msgid "Enable this if you want the users to be forced to use a strong password for their accounts."
+msgstr "Activez cette option si vous souhaitez que les utilisateurs soient obligés d’utiliser un mot de passe fort pour leurs comptes."
+
+#: classes/class.swpm-settings.php:938
+msgid "Force Strong Password for Members"
+msgstr "Forcer un mot de passe fort pour les membres"
+
+#: classes/class.swpm-settings.php:458
+msgid "Enable this option if you want the admin to receive a notification when a member registers."
+msgstr "Activez cette option si vous souhaitez que l’administrateur reçoive une notification lorsqu’un membre s’inscrit."
+
+#: classes/class.swpm-settings.php:452 classes/class.swpm-settings.php:689
+#: classes/class.swpm-settings.php:747
+msgid "Send Notification to Admin"
+msgstr "Envoyer une notification à l’administrateur"
+
+#: classes/class.swpm-settings.php:424
+msgid "Enter the subject for the admin notification email."
+msgstr "Entrez l’objet de l’e-mail de notification de l’administrateur."
+
+#: classes/class.swpm-settings.php:422
+msgid " You can put multiple email addresses separated by comma (,) in the above field to send the notification to multiple email addresses."
+msgstr " Vous pouvez placer plusieurs adresses e-mail séparées par une virgule (,) dans le champ ci-dessus pour envoyer la notification à plusieurs adresses e-mail."
+
+#: classes/class.swpm-settings.php:421 classes/class.swpm-settings.php:706
+#: classes/class.swpm-settings.php:764
+msgid "Enter the email address where you want the admin notification email to be sent to."
+msgstr "Entrez l’adresse e-mail à laquelle vous souhaitez envoyer l’e-mail de notification de l’administrateur."
+
+#: classes/class.swpm-settings.php:368
+msgid "Email Settings Overview"
+msgstr "Vue d’ensemble des paramètres de messagerie"
+
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:576
+msgid "Stripe API Live publishable key"
+msgstr "Clé publiable Stripe API Live"
+
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:563
+msgid "Stripe API Test secret key"
+msgstr "Clé secrète de test de l’API Stripe"
+
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:550
+msgid "Stripe API Test publishable key"
+msgstr "Clé publiable de test de l’API Stripe"
+
+#: classes/admin-includes/class.swpm-payment-settings-menu-tab.php:531
+msgid "Pre-fill Member Email Address"
+msgstr "Pré-remplir l’adresse e-mail du membre"
+
+#: classes/class.swpm-settings.php:312
+msgid " This can be useful when troubleshooting an issue. Turn it off and reset the log files after the troubleshooting is complete."
+msgstr " Cela peut être utile lors de la résolution d’un problème. Désactivez-le et réinitialisez les fichiers journaux une fois le dépannage terminé."
+
+#: classes/class.swpm-settings.php:1050
+msgid "Disable Access to WP Dashboard"
+msgstr "Désactiver l’accès au tableau de bord WP"
+
+#: classes/class.swpm-settings.php:1044
+msgid "Use this option if you want to show the admin toolbar to admin users only. The admin toolbar will be hidden for all other users."
+msgstr "Utilisez cette option si vous souhaitez afficher la barre d’outils d’administration aux utilisateurs administrateurs uniquement. La barre d’outils d’administration sera masquée pour tous les autres utilisateurs."
+
+#: classes/class.swpm-level-form.php:94
+msgid "Access duration must be > 0."
+msgstr "La durée d’accès doit être > 0."
+
+#: classes/class.swpm-level-form.php:59
+msgid "Date format is not valid."
+msgstr "Le format de date n’est pas valide."
+
+#: classes/class.swpm-init-time-tasks.php:150
+msgid "Sorry, Nonce verification failed."
+msgstr "Désolé, la vérification de Nonce a échoué."
+
+#: classes/class.swpm-front-registration.php:642
+#: classes/class.swpm-front-registration.php:758
+msgid "No user found with that email address."
+msgstr "Aucun utilisateur trouvé avec cette adresse e-mail."
+
+#: classes/class.swpm-front-registration.php:626
+msgid "Email address not valid."
+msgstr "Adresse e-mail non valide."
+
+#: classes/class.swpm-front-registration.php:88
+msgid "You will receive a unique link via email after the payment. You will be able to use that link to complete the premium membership registration."
+msgstr "Vous recevrez un lien unique par e-mail après le paiement. Vous pourrez utiliser ce lien pour compléter l’inscription à l’abonnement premium."
+
+#: classes/class.swpm-front-registration.php:25
+msgid "You are already logged in. You don't need to create another account. So the registration form is hidden."
+msgstr "Vous êtes déjà connecté. Vous n’avez pas besoin de créer un autre compte. Le formulaire d’inscription est donc masqué."
+
+#: classes/class.swpm-form.php:215
+msgid "Invalid membership level"
+msgstr "Niveau d’adhésion non valide"
+
+#: classes/class.swpm-members.php:31 views/admin_member_form_common_part.php:7
+msgid "Access Starts"
+msgstr "Début de l’accès"
+
+#: classes/class.swpm-form.php:64
+msgid "Username already exists."
+msgstr "Le nom d’utilisateur existe déjà."
+
+#: classes/class.swpm-form.php:42
+msgid " Use a different email address to complete the registration. If you want to use that email then you must enter the correct username associated with the existing WP user to connect with that account."
+msgstr " Utilisez une adresse e-mail différente pour terminer l’inscription. Si vous souhaitez utiliser cet e-mail, vous devez entrer le nom d’utilisateur correct associé à l’utilisateur WP existant pour vous connecter à ce compte."
+
+#: classes/class.simple-wp-membership.php:1097
+msgid "- a lowercase letter"
+msgstr "- une lettre minuscule"
+
+#: classes/class.simple-wp-membership.php:1097
+msgid "- an uppercase letter"
+msgstr "- une lettre majuscule"
+
+#: classes/class.simple-wp-membership.php:1091
+msgid "Invalid email address"
+msgstr "Adresse e-mail non valide"
+
+#: classes/class.simple-wp-membership.php:430
+msgid "The site admin can disable the Force WP User Synchronization feature in the settings to disable this feature and this error will go away."
+msgstr "L’administrateur du site peut désactiver la fonctionnalité Forcer la synchronisation utilisateur WP dans les paramètres pour désactiver cette fonctionnalité et cette erreur disparaîtra."
+
+#: classes/class.simple-wp-membership.php:429
+msgid "Contact the site admin and request them to check your username in the WP Users menu to see what happened with the WP user entry of your account."
+msgstr "Contactez l’administrateur du site et demandez-lui de vérifier votre nom d’utilisateur dans le menu Utilisateurs WP pour voir ce qui s’est passé avec l’entrée utilisateur WP de votre compte."
+
+#: classes/class.simple-wp-membership.php:326
+msgid "Go back to the home page by "
+msgstr "Retour à la page d’accueil en "
+
+#: classes/class.simple-wp-membership.php:325
+msgid "The admin of this site does not allow users to access the wp dashboard."
+msgstr "L’administrateur de ce site ne permet pas aux utilisateurs d’accéder au tableau de bord WP."
+
+#: classes/class.swpm-utils-subscription.php:519
+#: classes/class.swpm-utils-subscription.php:733
+#: views/payments/admin_edit_transaction.php:411
+#: views/payments/admin_edit_transaction.php:435
+msgid "Cancel Subscription"
+msgstr "Annuler l’abonnement"
+
+#: classes/admin-includes/class.swpm-payments-list-table.php:144
+#: views/payments/admin_add_edit_transaction_manually.php:185
+msgid "Subscriber ID"
+msgstr "ID d’abonné"
+
+#: classes/class.swpm-settings.php:920
+msgid "Enable this option if you want the member to be logged out of the account when he closes the browser."
+msgstr "Activez cette option si vous souhaitez que le membre soit déconnecté du compte lorsqu’il ferme le navigateur."
+
+#: classes/class.swpm-settings.php:914
+msgid "Logout Member on Browser Close"
+msgstr "Déconnecter le membre lors de la fermeture du navigateur"
+
+#: classes/class.swpm-settings.php:908
+msgid "You can enter an URL here to redirect the members to this page after they click the logout link to logout from your site."
+msgstr "Vous pouvez entrer une URL ici pour rediriger les membres vers cette page après avoir cliqué sur le lien de déconnexion pour se déconnecter de votre site."
+
+#: classes/class.swpm-settings.php:896
+msgid "Use this option if you want to hide the registration form to the logged-in members. If logged-in members visit the registration page, they will see a message instead of the registration form."
+msgstr "Utilisez cette option si vous souhaitez masquer le formulaire d’inscription aux membres connectés. Si les membres connectés visitent la page d’inscription, ils verront un message au lieu du formulaire d’inscription."
+
+#: classes/class.swpm-settings.php:890
+msgid "Hide Registration Form to Logged Users"
+msgstr "Masquer le formulaire d’inscription aux utilisateurs connectés"
+
+#: classes/class.swpm-settings.php:854
+msgid "Enable Auto Login After Registration"
+msgstr "Activer la connexion automatique après l’enregistrement"
+
+#: classes/class.swpm-settings.php:848
+msgid "You can enter an URL here to redirect the members to this page after they submit the registration form. Read <a href=\"https://simple-membership-plugin.com/configure-after-registration-redirect-for-members/\" target=\"_blank\">this documentation</a> to learn how to setup after registration redirect."
+msgstr "Vous pouvez entrer une URL ici pour rediriger les membres vers cette page après avoir soumis le formulaire d’inscription. Lisez <a href=\"https://simple-membership-plugin.com/configure-after-registration-redirect-for-members/ » target=\"_blank\">cette documentation</a> pour savoir comment configurer après la redirection d’enregistrement."
+
+#: classes/class.swpm-settings.php:830
+msgid "Membership Renewal URL"
+msgstr "URL de renouvellement de l’adhésion"
+
+#: classes/class.swpm-settings.php:902
+msgid "After Logout Redirect URL"
+msgstr "URL de redirection après déconnexion"
+
+#: classes/class.swpm-settings.php:824
+msgid "When enabled, expired members will be able to log into the system but won't be able to view any protected content. This allows them to easily renew their account by making another payment."
+msgstr "Lorsque cette option est activée, les membres expirés pourront se connecter au système, mais ne pourront afficher aucun contenu protégé. Cela leur permet de renouveler facilement leur compte en effectuant un autre paiement."
+
+#: classes/class.swpm-settings.php:603
+msgid " Email Settings (Bulk Account Activate Notification)"
+msgstr " Paramètres de messagerie (notification d’activation de compte en bloc)"
+
+#: classes/class.swpm-settings.php:508
+msgid "Email Settings (Password Reset)"
+msgstr "Paramètres de messagerie (réinitialisation du mot de passe)"
+
+#: classes/class.swpm-settings.php:485
+msgid "Admin Notification Email Body"
+msgstr "Corps de l’e-mail de notification de l’administrateur"
+
+#: classes/class.swpm-settings.php:474
+msgid "Admin Notification Email Subject"
+msgstr "Objet de l’e-mail de notification de l’administrateur"
+
+#: classes/class.swpm-settings.php:463 classes/class.swpm-settings.php:700
+#: classes/class.swpm-settings.php:758
+msgid "Admin Email Address"
+msgstr "Adresse e-mail de l’administrateur"
+
+#: classes/class.swpm-form.php:41
+msgid "Wordpress account exists with given email. But the given username doesn't match."
+msgstr "Le compte WordPress existe avec un e-mail donné. Mais le nom d’utilisateur donné ne correspond pas."
+
+#: classes/class.swpm-form.php:35
+msgid " Use a different username to complete the registration. If you want to use that username then you must enter the correct email address associated with the existing WP user to connect with that account."
+msgstr " Utilisez un nom d’utilisateur différent pour terminer l’inscription. Si vous souhaitez utiliser ce nom d’utilisateur, vous devez entrer l’adresse e-mail correcte associée à l’utilisateur WP existant pour vous connecter à ce compte."
+
+#: classes/class.swpm-form.php:34
+msgid "Wordpress account exists with given username. But the given email doesn't match."
+msgstr "Le compte WordPress existe avec un nom d’utilisateur donné. Mais l’e-mail donné ne correspond pas."
+
+#: classes/class.swpm-auth.php:121
+msgid "Alternatively, you can use a different browser (where you are not logged-in as ADMIN) to test the membership login."
+msgstr "Vous pouvez également utiliser un autre navigateur (où vous n’êtes pas connecté en tant qu’ADMINISTRATEUR) pour tester la connexion d’adhésion."
+
+#: classes/class.swpm-auth.php:122
+msgid "Your normal visitors or members will never see this message. This message is ONLY for ADMIN user."
+msgstr "Vos visiteurs ou membres normaux ne verront jamais ce message. Ce message s’adresse UNIQUEMENT à l’utilisateur ADMINISTRATEUR."
+
+#: classes/class.swpm-auth.php:120
+msgid "You are logged into the site as an ADMIN user in this browser. First, logout from WP Admin then you will be able to log in as a normal member."
+msgstr "Vous êtes connecté au site en tant qu’utilisateur ADMINISTRATEUR dans ce navigateur. Tout d’abord, déconnectez-vous de WP Admin, puis vous pourrez vous connecter en tant que membre normal."
+
+#: classes/class.swpm-ajax.php:27 classes/class.swpm-ajax.php:43
+#: classes/class.swpm-ajax.php:53
+msgid "Already taken"
+msgstr "Déjà pris"
+
+#: classes/class.swpm-access-control.php:226
+msgid " The rest of the content is not permitted for your membership level."
+msgstr " Le reste du contenu n’est pas autorisé pour votre niveau d’adhésion."
+
+#: classes/class.swpm-access-control.php:88
+#: classes/class.swpm-access-control.php:157
+msgid "This content is not permitted for your membership level."
+msgstr "Ce contenu n’est pas autorisé pour votre niveau d’adhésion."
+
+#: classes/class.simple-wp-membership.php:1107
+msgid "Apostrophe character is not allowed"
+msgstr "Le caractère apostrophe n’est pas autorisé"
+
+#: classes/class.swpm-settings.php:1038
+msgid "Show Adminbar to Admin"
+msgstr "Afficher la barre d’administration pour l’administrateur"
+
+#: classes/class.swpm-settings.php:86
+msgid "Enable/disable registration for free membership level. When you enable this option, make sure to specify a free membership level ID in the field below."
+msgstr "Activer/désactiver l’inscription pour le niveau d’adhésion gratuit. Lorsque vous activez cette option, assurez-vous de spécifier un ID de niveau d’adhésion gratuit dans le champ ci-dessous."
+
+#: classes/class.swpm-membership-levels.php:27
+msgid "Access Valid For/Until"
+msgstr "Accès valide de/jusqu’à"
+
+#: classes/class.swpm-membership-level.php:169
+msgid "Membership Level Updated Successfully."
+msgstr "Niveau d’adhésion mis à jour avec succès."
+
+#: classes/class.swpm-members.php:627
+msgid "Access starts date change operation successfully completed."
+msgstr "La date de début de l’accès a été modifiée avec succès."
+
+#: classes/class.swpm-members.php:590
+msgid "Membership level change operation completed successfully."
+msgstr "L’opération de changement de niveau d’adhésion s’est terminée avec succès."
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:321
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:432
+msgid "Select button color."
+msgstr "Sélectionner la couleur du bouton."
+
+#: views/payments/payment-gateway/admin_braintree_buy_now_button.php:116
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:146
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:430
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:151
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:505
+msgid "The following details are optional."
+msgstr "Les détails suivants sont optionnels."
+
+#: views/payments/payment-gateway/admin_braintree_buy_now_button.php:25
+msgid "Braintree Buy Now Button Configuration"
+msgstr "Configuration du bouton Acheter maintenant de Braintree"
+
+#: views/loggedin.php:16
+msgid "Logged in as"
+msgstr "Connecté en tant que"
+
+#: views/admin_tools_settings.php:74 views/admin_tools_settings.php:84
+msgid "Generate Registration Completion Link"
+msgstr "Générer le lien de fin d’inscription"
+
+#: views/admin_member_form_common_part.php:54
+msgid "Member Since"
+msgstr "Membre Depuis"
+
+#: views/admin_members_list.php:36
+msgid "All"
+msgstr "Tout"
+
+#: views/admin_edit_level.php:21
+msgid "Edit membership level"
+msgstr "Editer le Niveau d’Adhésion"
+
+#: views/admin_edit.php:70 views/admin_edit_v2.php:112
+msgid " to learn how to do it."
+msgstr " pour savoir comment le faire."
+
+#: classes/class.swpm-members.php:229 views/admin_category_list.php:16
+#: views/admin_membership_manage.php:34 views/admin_post_list.php:16
+msgid "Read the "
+msgstr "Lisez "
+
+#: views/admin_add_level.php:49 views/admin_edit_level.php:59
+msgid "Months (Access expires after given number of months)"
+msgstr "Mois (Les accès expirent après un certain nombre de mois)"
+
+#: views/admin_add_level.php:47
+msgid "Weeks (Access expires after given number of weeks"
+msgstr "Semaines (Les accès expirent après un certain nombre de semaine)"
+
+#: views/admin_add_level.php:32 views/admin_edit_level.php:40
+msgid "Membership Level Name"
+msgstr "Nom du Niveau d’Adhésion"
+
+#: views/admin_add_level.php:22
+msgid "Create new membership level."
+msgstr "Créer un nouveau Niveau d’Adhésion."
+
+#: views/admin_add.php:53
+msgid "Add New Member "
+msgstr "Ajouter un Nouveau Membre "
+
+#: classes/shortcode-related/class.swpm-shortcodes-handler.php:191
+msgid "Click here to complete your paid registration"
+msgstr "Cliquez ici pour compléter votre inscription"
+
+#: classes/class.swpm-members.php:76 classes/class.swpm-utils.php:254
+#: views/admin_members_list.php:39
+msgid "Activation Required"
+msgstr "Activation requise"
+
+#: classes/class.swpm-utils-misc.php:528
+msgid " your account to gain access to this content."
+msgstr " votre compte pour avoir accès à ce contenu."
+
+#: classes/class.swpm-settings.php:926
+msgid "Allow Account Deletion"
+msgstr "Autoriser la suppression de compte"
+
+#: classes/class.swpm-settings.php:818
+msgid "Enable Expired Account Login"
+msgstr "Autoriser la connexion de compte expiré"
+
+#: classes/class.swpm-settings.php:628
+msgid " Email Settings (Email Activation)"
+msgstr " Réglages e-mail (Activation par e-mail)"
+
+#: classes/class.swpm-settings.php:533
+msgid " Email Settings (Account Upgrade Notification)"
+msgstr " Paramètres Email (Notification de mise à jour de Compte)"
+
+#: classes/admin-includes/class.swpm-send-direct-email-menu.php:292
+#: classes/class.swpm-settings.php:399 classes/class.swpm-settings.php:430
+#: classes/class.swpm-settings.php:511 classes/class.swpm-settings.php:536
+#: classes/class.swpm-settings.php:570 classes/class.swpm-settings.php:606
+#: classes/class.swpm-settings.php:631 classes/class.swpm-settings.php:667
+#: classes/class.swpm-settings.php:725 classes/class.swpm-settings.php:783
+msgid "Email Subject"
+msgstr "Sujet"
+
+#: classes/class.swpm-settings.php:373
+msgid "From Email Address"
+msgstr "Adresse d’envoi"
+
+#: classes/class.swpm-settings.php:233
+msgid "Registration Page URL"
+msgstr "URL d’Enregistrement"
+
+#: classes/class.swpm-settings.php:142
+msgid "Members Must be Logged in to Comment"
+msgstr "Les membres doivent être connectées pour pouvoir commenter"
+
+#: classes/class.swpm-settings.php:114 classes/class.swpm-settings.php:1093
+#: views/admin_add_level.php:65 views/admin_edit_level.php:79
+msgid "Default Account Status"
+msgstr "État du compte par défaut"
+
+#: classes/class.swpm-settings.php:1026
+msgid "Hide Adminbar"
+msgstr "Cacher la barre d’Admin"
+
+#: classes/class.swpm-settings.php:102
+msgid "Enable More Tag Protection"
+msgstr "Activer la protection de la balise \"Lire la suite\""
+
+#: classes/class.swpm-protection.php:27
+msgid "The category or parent category of this post is protected. You can change the category protection settings from the "
+msgstr "La catégorie ou la catégorie parente de cet article est protégée. Vous pouvez modifier les paramètres de protection des catégories à partir de "
+
+#: classes/class.swpm-members.php:1022
+msgid "Bulk Operation"
+msgstr "Opération en bloc"
+
+#: classes/class.swpm-front-registration.php:708
+msgid "New password has been sent to your email address."
+msgstr "Le nouveau mot de passe a été envoyé à votre adresse e-mail."
+
+#: classes/class.swpm-front-registration.php:409
+msgid "Membership Level Couldn't be found."
+msgstr "Le Niveau d’Adhésion est introuvable."
+
+#: classes/class.swpm-front-registration.php:248
+#: classes/class.swpm-utils-misc.php:502 classes/class.swpm-utils-misc.php:528
+#: classes/class.swpm-wp-tasks.php:80
+msgid "Please"
+msgstr "Veuillez"
+
+#: classes/class.swpm-front-registration.php:86
+msgid " page to pay for a premium membership."
+msgstr " page pour payer un abonnement premium."
+
+#: classes/class.swpm-form.php:56
+msgid "Username contains invalid character"
+msgstr "Le nom d’utilisateur contient un caractère non valide"
+
+#: classes/class.simple-wp-membership.php:976 classes/class.swpm-form.php:52
+msgid "Username is required"
+msgstr "Le nom d’utilisateur est requis"
+
+#: classes/class.swpm-auth.php:240
+msgid "Session Expired."
+msgstr "Session expirée."
+
+#: classes/class.swpm-auth.php:476
+msgid "Logged Out Successfully."
+msgstr "Déconnection réussie."
+
+#: classes/class.swpm-auth.php:355 classes/class.swpm-utils-misc.php:225
+msgid "click here"
+msgstr "cliquez ici"
+
+#: classes/class.swpm-auth.php:119
+msgid " to see the profile you are currently logged into in this browser."
+msgstr " pour voir le profil avec lequel vous êtes actuellement connecté dans ce navigateur."
+
+#: classes/admin-includes/class.swpm-reports-admin-menu.php:42
+#: classes/class.simple-wp-membership.php:1168
+#: classes/class.swpm-category-list.php:24
+#: classes/class.swpm-membership-levels.php:16
+#: classes/class.swpm-membership-levels.php:260
+#: classes/class.swpm-membership-levels.php:264
+#: classes/class.swpm-post-list.php:25
+msgid "Membership Levels"
+msgstr "Niveaux d’Abonnement"
+
+#: classes/class.simple-wp-membership.php:1104
+msgid " characters required"
+msgstr " caractères requis"
+
+#: classes/class.simple-wp-membership.php:1097
+msgid "- a digit"
+msgstr "- un chiffre"
+
+#: classes/class.simple-wp-membership.php:805
+#: views/admin_membership_manage.php:85
+msgid "Yes, Protect this content."
+msgstr "Oui, Protéger ce contenu."
+
+#: classes/class.simple-wp-membership.php:804
+#: views/admin_membership_manage.php:84
+msgid "No, Do not protect this content."
+msgstr "Non, Ne pas protéger ce contenu."
+
+#: classes/admin-includes/class.swpm-membership-level-report-menu-tab.php:55
+#: classes/admin-includes/class.swpm-payments-list-table.php:146
+#: classes/admin-includes/class.swpm-send-direct-email-menu.php:423
+#: classes/class.swpm-category-list.php:23 classes/class.swpm-members.php:30
+#: classes/class.swpm-membership-levels.php:15
+#: classes/class.swpm-membership-levels.php:25
+#: classes/class.swpm-post-list.php:24 views/add-v2.php:135 views/add.php:50
+#: views/admin_add.php:41 views/admin_add_v2.php:85 views/admin_edit.php:83
+#: views/admin_edit_v2.php:125 views/admin_members_list.php:54
+#: views/edit-v2.php:181 views/edit.php:79
+#: views/payments/admin_add_edit_transaction_manually.php:143
+#: views/payments/admin_edit_transaction.php:373
+#: views/payments/payment-gateway/admin_braintree_buy_now_button.php:53
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:38
+#: views/payments/payment-gateway/admin_paypal_buy_now_button.php:236
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:198
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:40
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:325
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:230
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:45
+#: views/payments/payment-gateway/admin_stripe_buy_now_button.php:331
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:49
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:405
+#: views/payments/payment-gateway/admin_stripe_sca_subscription_button.php:128
+#: views/payments/payment-gateway/admin_stripe_subscription_button.php:111
+msgid "Membership Level"
+msgstr "Niveau d’Adhésion"
+
+#: classes/admin-includes/class.swpm-payment-buttons-list-table.php:80
+msgid "Membership Level ID"
+msgstr "ID du Niveau d’Adhésion"
+
+#: views/admin_post_list.php:13
+msgid "Next, select an existing membership level from the drop-down box below and then select posts and pages you want to grant access to (for that particular membership level)."
+msgstr "Ensuite, sélectionnez un niveau d’adhésion existant dans la liste déroulante ci-dessous, puis sélectionnez les publications et les pages auxquelles vous souhaitez accorder l’accès (pour ce niveau d’adhésion particulier)."
+
+#: views/admin_post_list.php:10
+msgid "First of all, globally protect posts and pages on your site by selecting \"General Protection\" from the drop-down box below and then select posts and pages that should be protected from non-logged in users."
+msgstr "Tout d’abord, protégez globalement les publications et les pages de votre site en sélectionnant \"Protection générale\" dans la liste déroulante ci-dessous, puis sélectionnez les publications et les pages qui doivent être protégées contre les utilisateurs non connectés."
+
+#: views/admin_edit_level.php:130
+msgid "If enabled, decryptable member password is temporarily stored in the database until the account is activated."
+msgstr "S’il est activé, le mot de passe déchiffrable du membre est temporairement stocké dans la base de données jusqu’à ce que le compte soit activé."
+
+#: views/admin_edit_level.php:128
+msgid "Enable new user activation via email. When enabled, members will need to click on an activation link that is sent to their email address to activate the account. Useful for free membership."
+msgstr "Activez l’activation d’un nouvel utilisateur par e-mail. Lorsqu’il est activé, les membres devront cliquer sur un lien d’activation qui est envoyé à leur adresse e-mail pour activer le compte. Utile pour l’adhésion gratuite."
+
+#: views/admin_edit_level.php:56
+msgid "Weeks (Access expires after given number of weeks)"
+msgstr "Semaines (l’accès expire après un nombre donné de semaines)"
+
+#: views/admin_edit_level.php:51
+msgid "No Expiry (Access for this level will not expire until cancelled)"
+msgstr "Pas d’expiration (l’accès pour ce niveau n’expirera pas tant qu’il n’aura pas été annulé)"
+
+#: views/admin_edit_level.php:32
+msgid "You are currently editing: "
+msgstr "Vous modifiez actuellement : "
+
+#: views/admin_edit.php:138 views/admin_edit_v2.php:182
+msgid "This is calculated based on the current membership level assigned to this member and the expiry condition that you have set for that membership level."
+msgstr "Ceci est calculé en fonction du niveau d’adhésion actuel attribué à ce membre et de la condition d’expiration que vous avez définie pour ce niveau d’adhésion."
+
+#: views/admin_edit.php:131 views/admin_edit_v2.php:175
+msgid "Expiry Date"
+msgstr "Date d’expiration"
+
+#: views/admin_post_list.php:16
+msgid " to learn how to use it."
+msgstr " pour apprendre comment l’utiliser."
+
+#: classes/class.swpm-front-registration.php:643
+#: classes/class.swpm-front-registration.php:733
+#: classes/class.swpm-front-registration.php:759
+msgid "Email Address: "
+msgstr "Adresse e-mail : "
+
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:154
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:441
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:358
+msgid "Trial Billing Period"
+msgstr "Période d’essai"
+
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:146
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:433
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:350
+msgid "Trial Billing Amount"
+msgstr "Montant de l’essai"
+
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:140
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:427
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:346
+msgid "Trial Billing Details (Leave empty if you are not offering a trial period)"
+msgstr "Détails de la période d’essai (laisser vide si vous ne proposez pas de période d’essai)"
+
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:127
+#: views/payments/payment-gateway/admin_paypal_subscription_button.php:412
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:338
+msgid "Re-attempt on Failure"
+msgstr "Réessayer en cas d’erreur"
+
+#: views/admin_add_level.php:51 views/admin_edit_level.php:62
+msgid "Years (Access expires after given number of years)"
+msgstr "Ans (l’accès expire après un nombre d’années donné)"
+
+#: views/admin_add_level.php:40 views/admin_edit_level.php:48
+msgid "Access Duration"
+msgstr "Durée de l’abonnement"
+
+#: views/admin_add_level.php:19
+msgid "Add Membership Level"
+msgstr "Ajouter un nouveau niveau d’abonnement"
+
+#: views/add-v2.php:169 views/add.php:83
+msgid "I agree to the "
+msgstr "J’accepte les "
+
+#: views/add-v2.php:157 views/add.php:71
+msgid "I accept the "
+msgstr "J’accepte les "
+
+#: classes/shortcode-related/class.swpm-shortcodes-handler.php:231
+#: classes/shortcode-related/class.swpm-shortcodes-handler.php:299
+msgid "You are not logged-in as a member"
+msgstr "Vous n’êtes pas connecté en tant que membre"
+
+#: classes/shortcode-related/class.swpm-shortcodes-handler.php:167
+msgid "Your membership profile will be updated to reflect the payment."
+msgstr "Votre niveau d’adhésion va être mis à jour en fonction de votre paiement."
+
+#: classes/class.swpm-utils-member.php:36
+#: classes/class.swpm-utils-member.php:44
+#: classes/class.swpm-utils-member.php:52
+#: classes/class.swpm-utils-member.php:62
+#: classes/class.swpm-utils-member.php:68
+msgid "User is not logged in."
+msgstr "L’utilisateur n’est pas connecté."
+
+#: classes/class.swpm-settings.php:1078
+msgid "Default Membership Level"
+msgstr "Niveau d’abonnement par défaut"
+
+#. translators: %s: link to the plugin site
+#: classes/class.swpm-settings.php:1454
+msgid "Visit the %s to read setup and configuration documentation."
+msgstr "Visitez le %s pour lire la documentation d’installation et de configuration."
+
+#: classes/class.swpm-membership-level.php:103
+msgid "Membership Level Creation Successful."
+msgstr "Création du Niveau d’Adhésion réussie."
+
+#: views/payments/payment-gateway/admin_stripe_sca_buy_now_button.php:31
+msgid "Stripe SCA Buy Now Button Configuration"
+msgstr "Configuration du bouton Acheter Maintenant de Stripe SCA"
+
+#: classes/admin-includes/class.swpm-send-direct-email-menu.php:421
+#: classes/class.swpm-members.php:26 views/add-v2.php:77 views/add.php:22
+#: views/admin_add.php:16 views/admin_add_v2.php:48 views/admin_edit.php:28
+#: views/admin_edit_v2.php:58 views/edit-v2.php:67 views/edit.php:27
+msgid "Username"
+msgstr "Identifiant"
+
+#: classes/class.swpm-settings.php:46 classes/class.swpm-settings.php:77
+msgid "General Settings"
+msgstr "Réglages généraux"
+
+#: classes/class.swpm-members.php:29 views/add-v2.php:86 views/add.php:26
+#: views/edit-v2.php:73 views/edit.php:31
+msgid "Email"
+msgstr "E-mail"
+
+#: classes/admin-includes/class.swpm-payments-list-table.php:138
+#: views/forgot_password.php:17
+#: views/payments/admin_add_edit_transaction_manually.php:111
+#: views/payments/admin_edit_transaction.php:337
+msgid "Email Address"
+msgstr "Adresse e-mail"
+
+#: classes/admin-includes/class.swpm-payments-list-table.php:137
+#: classes/class.swpm-members.php:25
+#: classes/class.swpm-membership-levels.php:24
+msgid "ID"
+msgstr "ID"
+
+#: classes/shortcode-related/class.swpm-shortcodes-handler.php:260
+#: views/loggedin.php:60
+msgid "Logout"
+msgstr "Déconnexion"
+
+#: classes/class.swpm-settings.php:48
+msgid "Email Settings"
+msgstr "Réglages de l’e-mail"
+
+#: views/add-v2.php:95 views/add.php:30 views/admin_add.php:24
+#: views/admin_add_v2.php:62 views/admin_edit.php:53 views/admin_edit_v2.php:87
+#: views/edit-v2.php:82 views/edit.php:35 views/login.php:58
+msgid "Password"
+msgstr "Mot de passe"
+
+#: classes/admin-includes/class.swpm-payment-buttons-list-table.php:81
+msgid "Button Type"
+msgstr "Type de bouton"
+
+#: views/add-v2.php:184 views/add.php:94
+msgid "Register"
+msgstr "S’inscrire"
+
+#: views/payments/payment-gateway/paypal_button_shortcode_view.php:259
+#: views/payments/payment-gateway/paypal_button_shortcode_view.php:261
+msgid "Subscribe Now"
+msgstr "Abonnez-vous maintenant"
+
+#: views/payments/payment-gateway/admin_paypal_buy_now_new_button.php:280
+#: views/payments/payment-gateway/admin_paypal_subscription_new_button.php:391
+msgid "Pill"
+msgstr "Pastille"
